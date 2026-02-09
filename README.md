@@ -1,14 +1,6 @@
-![scenario](https://github.com/langwatch/scenario-go/raw/main/assets/scenario-wide.webp)
+# Scenario (python, go): Use an Agent to test your Agent
+github repo: https://github.com/Kneha256/ai-llm-scenario-automation.git
 
-
-![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/langwatch/scenario-go/ci.yml)
-![GoDoc](https://godoc.org/github.com/langwatch/scenario-go?status.svg)
-![GitHub Release](https://img.shields.io/github/v/release/langwatch/scenario-go)
-![Go Report Card](https://goreportcard.com/badge/github.com/langwatch/scenario-go)
-![Discord](https://img.shields.io/discord/1227886780536324106?label=join%20our%20discord%20community&color=%235865F2)
-
-
-# Scenario (Go): Use an Agent to test your Agent
 
 Scenario is a library for testing agents end-to-end as a human would, but without having to manually do it. The automated testing agent covers every single scenario for you.
 
@@ -127,9 +119,6 @@ Now run it with go test:
 ```bash
 go test test_vegetarian_recipe_agent.go
 ```
-
-You can find a fully working example in [examples/vegetarianrecipeagent_test.py](examples/vegetarianrecipeagent_test.go).
-
 ## Customize strategy and max_turns
 
 You can customize how should the testing agent go about testing by defining a Strategy. You can also limit the maximum number of turns the scenario will take by setting the MaxTurns option, this defaults to 10.
